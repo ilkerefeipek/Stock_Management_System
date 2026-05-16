@@ -1,0 +1,84 @@
+# =========================================================
+# Visual Studio + .NET — Build artifacts (always regenerable)
+# =========================================================
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+# =========================================================
+# Visual Studio — Per-user / IDE state
+# =========================================================
+.vs/
+*.user
+*.userprefs
+*.userosscache
+*.suo
+*.sln.docstates
+*.VisualState.xml
+mono_crash.*
+
+# =========================================================
+# NuGet — packages restored from packages.config
+# =========================================================
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nupkg
+*.snupkg
+
+# =========================================================
+# Database — schema goes in .sql scripts, binaries do NOT
+# =========================================================
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.bacpac
+*.dbproj
+
+# =========================================================
+# Secrets / certificates
+# =========================================================
+*.pfx
+*.snk
+*.p12
+*.key
+appsettings.Local.json
+appsettings.Development.json
+App.config.Local
+*.local.config
+
+# =========================================================
+# Project-specific
+# =========================================================
+# Root-level backup archive — duplicate of source, do not commit
+ilkerefeipek_20232425024.zip
+
+# Test results, profiling
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
+
+# Visual Studio Code (in case it appears later)
+.vscode/
+
+# Resharper / Rider
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# JetBrains
+.idea/
+
+# =========================================================
+# OS
+# =========================================================
+.DS_Store
+Thumbs.db
+desktop.ini
