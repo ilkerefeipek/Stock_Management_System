@@ -1,0 +1,142 @@
+﻿namespace ilkerefeipek_20232425024.UI
+{
+    partial class SupplierAddForm
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(SupplierAddForm));
+            this.btnSave = new System.Windows.Forms.Button();
+            this.chkActive = new System.Windows.Forms.CheckBox();
+            this.txtBrandName = new System.Windows.Forms.TextBox();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.txtPhotoPath = new System.Windows.Forms.TextBox();
+            this.label2 = new System.Windows.Forms.Label();
+            this.SuspendLayout();
+            // 
+            // btnSave
+            // 
+            this.btnSave.Font = new System.Drawing.Font("Microsoft Sans Serif", 25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSave.ForeColor = System.Drawing.Color.OrangeRed;
+            this.btnSave.Location = new System.Drawing.Point(654, 773);
+            this.btnSave.Name = "btnSave";
+            this.btnSave.Size = new System.Drawing.Size(371, 136);
+            this.btnSave.TabIndex = 26;
+            this.btnSave.Text = "Kaydet";
+            this.btnSave.UseVisualStyleBackColor = true;
+            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
+            // 
+            // chkActive
+            // 
+            this.chkActive.Location = new System.Drawing.Point(756, 496);
+            this.chkActive.Name = "chkActive";
+            this.chkActive.Size = new System.Drawing.Size(91, 84);
+            this.chkActive.TabIndex = 25;
+            this.chkActive.UseVisualStyleBackColor = true;
+            // 
+            // txtBrandName
+            // 
+            this.txtBrandName.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtBrandName.Location = new System.Drawing.Point(756, 223);
+            this.txtBrandName.Multiline = true;
+            this.txtBrandName.Name = "txtBrandName";
+            this.txtBrandName.Size = new System.Drawing.Size(357, 57);
+            this.txtBrandName.TabIndex = 22;
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Location = new System.Drawing.Point(417, 513);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(254, 67);
+            this.label4.TabIndex = 21;
+            this.label4.Text = "Aktif mi?";
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(337, 217);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(334, 67);
+            this.label1.TabIndex = 18;
+            this.label1.Text = "Marka İsmi:";
+            // 
+            // txtPhotoPath
+            // 
+            this.txtPhotoPath.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtPhotoPath.Location = new System.Drawing.Point(756, 381);
+            this.txtPhotoPath.Multiline = true;
+            this.txtPhotoPath.Name = "txtPhotoPath";
+            this.txtPhotoPath.Size = new System.Drawing.Size(357, 57);
+            this.txtPhotoPath.TabIndex = 28;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(272, 371);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(399, 67);
+            this.label2.TabIndex = 27;
+            this.label2.Text = "Fotoğraf Yolu:";
+            // 
+            // SupplierAddForm
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(11F, 24F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.OrangeRed;
+            this.ClientSize = new System.Drawing.Size(1636, 990);
+            this.Controls.Add(this.txtPhotoPath);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.btnSave);
+            this.Controls.Add(this.chkActive);
+            this.Controls.Add(this.txtBrandName);
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.label1);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Name = "SupplierAddForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "SupplierAddForm";
+            this.Load += new System.EventHandler(this.SupplierAddForm_Load);
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Button btnSave;
+        private System.Windows.Forms.CheckBox chkActive;
+        private System.Windows.Forms.TextBox txtBrandName;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.TextBox txtPhotoPath;
+        private System.Windows.Forms.Label label2;
+    }
+}
